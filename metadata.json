@@ -1,0 +1,6 @@
+{
+  "name": "HybridStudio",
+  "description": "Hybrid mobile DAW with FL-style playlist & piano roll, Koala-style live sampler pads with choke groups, and Gemini AI beat generation & multi-PDF assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
